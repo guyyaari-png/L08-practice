@@ -60,6 +60,7 @@ L08-practice/
 │   human.py + label_server.py + evaluate_judges.py (10) · ab_test.py + rejudge.py (11)
 ├── versions/                ← A/ · B/ · judge.md
 ├── texts/                   ← t1..t6.txt
+├── screenshots/             ← צילום לכל נקודת בקרה
 ├── runs/                    ← t1-loop.md + step4-*.txt (4) · step7/ (7) · log-A|B.jsonl (8)
 └── results/                 ← A.csv · B.csv · noise-A.png (9) · human_a.csv · confusion.md|png (10) · ab.md (11)
 ```
