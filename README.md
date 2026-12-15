@@ -67,3 +67,21 @@ L08-practice/
 ## שקיפות
 
 הקוד והסוכנים נבנו עם Claude Code. כל הקריאות למודלים אמיתיות, ומתועדות ב־`runs/`. התיוג האנושי (שלב 10) נעשה על ידי בלבד, בדף עיוור בלי ציונים.
+
+## צילומי מסך
+
+> צילומי מסך של פלט טרמינל: הפקודות הורצו מחדש ב־15.12.2026, והפלט האמיתי שלהן מוצג בחלון בסגנון טרמינל. צילומי דף (דף התיוג, דף המשחק) צולמו ישירות מהדפדפן.
+
+| שלב | צילום |
+|---|---|
+| 1 · מודל ההטמעה ירד | [01-model-ready.jpg](screenshots/01-model-ready.jpg) |
+| 2 · סט הבדיקה | [02-test-set.jpg](screenshots/02-test-set.jpg) |
+| 3 · סוכני התרגום (A) והנחיית B | [03-agents.jpg](screenshots/03-agents.jpg) |
+| **4 ✅** · מעגל עיוור מול אותה שיחה (זליגה) | [04-loop-leakage.jpg](screenshots/04-loop-leakage.jpg) |
+| 5 · ‏noise.py: אותו זרע = אותו פלט | [05-noise-seeds.jpg](screenshots/05-noise-seeds.jpg) |
+| **6 ✅** · judge_tools משחזר את שקף 22 | [06-judge-tools-selftest.jpg](screenshots/06-judge-tools-selftest.jpg) |
+| 7 · השופט על ORIG מול R3 | [07-judge-agent-r3.jpg](screenshots/07-judge-agent-r3.jpg) |
+| 8 · ‏run_loop.py גרסה A | [08-run-loop-A.jpg](screenshots/08-run-loop-A.jpg) |
+| **9 ✅** · גרף איכות מול רעש | [results/noise-A.png](results/noise-A.png) |
+| **10 ✅** · דף התיוג העיוור + מטריצות בלבול | [10-blind-labelling-page.jpg](screenshots/10-blind-labelling-page.jpg) · [10-confusion-matrices.jpg](screenshots/10-confusion-matrices.jpg) · [confusion.png](results/confusion.png) |
+| **11 ✅** · גרסה B ו־p-value | [11-ab-test.jpg](screenshots/11-ab-test.jpg) |
