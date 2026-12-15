@@ -1,0 +1,16 @@
+{"id": "t1|word|0.5|42", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t1|word|0.5|43", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t2|word|0.4|42", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t2|word|0.5|42", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t2|word|0.5|43", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t2|word|0.5|44", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t3|word|0.3|44", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t3|word|0.4|42", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t3|word|0.4|44", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t3|word|0.5|43", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t3|word|0.5|44", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t4|word|0.4|44", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t4|word|0.5|44", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t5|word|0.5|44", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t6|word|0.5|42", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
+{"id": "t6|word|0.5|43", "error": "claude call failed: API Error: Haiku 5.5 can't help with this. Start a new session to continue."}
